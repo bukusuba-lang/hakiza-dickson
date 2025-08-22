@@ -1,0 +1,15 @@
+{
+  "name": "hakiza-dickson-website",
+  "version": "1.0.0",
+  "description": "Official website for RTN Hakiza Dickson - NRM Flag Bearer for Mayor of Bweyogerere Division",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "start": "python3 -m http.server 8080",
+    "build": "echo 'No build step needed for static site'",
+    "preview": "python3 -m http.server 8080"
+  },
+  "keywords": ["hakiza-dickson", "nrm", "bweyogerere", "mayor", "uganda", "politics"],
+  "author": "DB Digital Concepts Ug",
+  "license": "MIT"
+}
